@@ -30,8 +30,4 @@ test('web table', async({page}) => {
   const tableCountColumn = await page.locator('.table-striped thead th').count();
   console.log(tableCountColumn)
 
-  //
-
-
-
 })
