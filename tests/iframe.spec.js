@@ -26,5 +26,4 @@ test('frame2', async({page}) => {
 
   await frame1.locator('//input[@id="lastName"]').fill("agaram");
 
-  await page.waitForTimeout(3000);
 })
