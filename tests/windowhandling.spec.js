@@ -19,7 +19,7 @@ test('amazon', async({browser}) => {
   await subPage.locator('//input[@id="buy-now-button"]').click();
 
   await amazon.bringToFront();
-  await amazon.waitForTimeout(3000);
+  await amazon.waitForTimeout(6000);
 
   await subPage.bringToFront();
   await subPage.waitForTimeout(3000);
