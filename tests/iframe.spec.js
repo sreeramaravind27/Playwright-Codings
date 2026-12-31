@@ -5,7 +5,7 @@ test('iframe', async({page}) => {
   await page.frameLocator('//iframe[@src="new-tab-sample.php" and @height="150px"]')
             .locator('//a[@class="external-link"]')
             .click();
-  await page.waitForTimeout(5000);
+  await page.waitForTimeout(4000);
 })
 
 test('nested iframe', async({page}) => {
@@ -15,7 +15,7 @@ test('nested iframe', async({page}) => {
             .frameLocator('//iframe[@id="pact3"]')
             .locator('//input[@id="glaf"]')
             .fill('Playwright Class');
-  await page.waitForTimeout(5000);
+  await page.waitForTimeout(4000);
 })
 
 test('frame2', async({page}) => {
@@ -26,5 +26,5 @@ test('frame2', async({page}) => {
 
   await frame1.locator('//input[@id="lastName"]').fill("agaram");
 
-  await page.waitForTimeout(5000);
+  await page.waitForTimeout(4000);
 })
